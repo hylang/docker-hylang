@@ -28,8 +28,8 @@
 					"ppc64le"
 				]
 			},
-			"python3.15-alpine3.24": {
-				"from": "python:3.15-alpine3.24",
+			"python3.15-alpine3.25": {
+				"from": "python:3.15-alpine3.25",
 				"arches": [
 					"amd64",
 					"arm32v6",
@@ -41,8 +41,8 @@
 					"s390x"
 				]
 			},
-			"python3.15-alpine3.23": {
-				"from": "python:3.15-alpine3.23",
+			"python3.15-alpine3.24": {
+				"from": "python:3.15-alpine3.24",
 				"arches": [
 					"amd64",
 					"arm32v6",
@@ -95,8 +95,8 @@
 					"ppc64le"
 				]
 			},
-			"python3.14-alpine3.24": {
-				"from": "python:3.14-alpine3.24",
+			"python3.14-alpine3.25": {
+				"from": "python:3.14-alpine3.25",
 				"arches": [
 					"amd64",
 					"arm32v6",
@@ -108,8 +108,8 @@
 					"s390x"
 				]
 			},
-			"python3.14-alpine3.23": {
-				"from": "python:3.14-alpine3.23",
+			"python3.14-alpine3.24": {
+				"from": "python:3.14-alpine3.24",
 				"arches": [
 					"amd64",
 					"arm32v6",
@@ -162,8 +162,8 @@
 					"ppc64le"
 				]
 			},
-			"python3.13-alpine3.24": {
-				"from": "python:3.13-alpine3.24",
+			"python3.13-alpine3.25": {
+				"from": "python:3.13-alpine3.25",
 				"arches": [
 					"amd64",
 					"arm32v6",
@@ -175,8 +175,8 @@
 					"s390x"
 				]
 			},
-			"python3.13-alpine3.23": {
-				"from": "python:3.13-alpine3.23",
+			"python3.13-alpine3.24": {
+				"from": "python:3.13-alpine3.24",
 				"arches": [
 					"amd64",
 					"arm32v6",
@@ -211,8 +211,8 @@
 					"ppc64le"
 				]
 			},
-			"python3.12-alpine3.24": {
-				"from": "python:3.12-alpine3.24",
+			"python3.12-alpine3.25": {
+				"from": "python:3.12-alpine3.25",
 				"arches": [
 					"amd64",
 					"arm32v6",
@@ -224,8 +224,8 @@
 					"s390x"
 				]
 			},
-			"python3.12-alpine3.23": {
-				"from": "python:3.12-alpine3.23",
+			"python3.12-alpine3.24": {
+				"from": "python:3.12-alpine3.24",
 				"arches": [
 					"amd64",
 					"arm32v6",
@@ -260,8 +260,8 @@
 					"ppc64le"
 				]
 			},
-			"python3.11-alpine3.24": {
-				"from": "python:3.11-alpine3.24",
+			"python3.11-alpine3.25": {
+				"from": "python:3.11-alpine3.25",
 				"arches": [
 					"amd64",
 					"arm32v6",
@@ -273,8 +273,8 @@
 					"s390x"
 				]
 			},
-			"python3.11-alpine3.23": {
-				"from": "python:3.11-alpine3.23",
+			"python3.11-alpine3.24": {
+				"from": "python:3.11-alpine3.24",
 				"arches": [
 					"amd64",
 					"arm32v6",
